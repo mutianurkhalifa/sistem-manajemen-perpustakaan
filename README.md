@@ -1,18 +1,8 @@
-- Proyek ini merupakan implementasi konsep Pemrograman Berorientasi Objek (OOP) dalam bahasa Kotlin, berdasarkan UML Class Diagram → Code → Analisis.
+Proyek ini merupakan implementasi konsep Pemrograman Berorientasi Objek (OOP) dalam bahasa Kotlin, berdasarkan UML Class Diagram → Code → Analisis.
 Tujuannya untuk menunjukkan penerapan inheritance, abstraction, polymorphism, encapsulation, dan interface dalam konteks sistem perpustakaan sederhana.
 
-- struktur proyek 
-com.polman.oop.diagram2code/
-│
-├── Person.kt          # Kelas abstrak dasar untuk Member dan Librarian
-├── MemberLevel.kt     # Enum berisi level keanggotaan (REGULAR, GOLD, PLATINUM)
-├── Member.kt          # Subclass Person dengan perhitungan denda
-├── Librarian.kt       # Subclass Person untuk pustakawan
-├── Loanable.kt        # Interface yang dapat dipinjam (dipakai oleh Book)
-├── Book.kt            # Representasi buku yang bisa dipinjam/dikembalikan
-└── Main.kt            # Program utama untuk simulasi sistem
-
 🧠 Contoh Output Program
+
 === SISTEM MANAJEMEN PERPUSTAKAAN ===
 
 1️⃣ Hasil showInfo():
