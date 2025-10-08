@@ -14,7 +14,7 @@ class Book(
         require(id.isNotBlank()) { "ID tidak boleh kosong" }
         require(title.isNotBlank()) { "Judul tidak boleh kosong" }
         require(author.isNotBlank()) { "Author tidak boleh kosong" }
-        require(year in 1400..2100) { "year harus antara 1400 dan 2100" } // ✅ Ini yang diubah
+        require(year in 1400..2100) { "year harus antara 1400 dan 2100" }
         require(totalCount >= 0) { "Total count harus >= 0" }
         availableCount = totalCount
     }
